@@ -124,7 +124,7 @@ typing-extensions==4.15.0
 typing-inspect==0.9.0
 typing-inspection==0.4.2
 tzdata==2026.2
-urllib3==2.7.0
+urllib3==2.8.0
 utm==0.8.1
 wrapt==2.2.1
 xarray==2026.4.0
